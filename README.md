@@ -35,14 +35,14 @@ you can easily plot figures like what you do in ipython notebooks.
 
 Checkout the following examples for how to use:
 
-1. [Scatter](http://viewer.gorilla-repl.org/view.html?source=github&user=findmyway&repo=plotly-clj&path=examples/scatter.clj)
-2. [Bubble-Charts](http://viewer.gorilla-repl.org/view.html?source=github&user=findmyway&repo=plotly-clj&path=examples/bubble-charts.clj)
-3. [Line-Charts](http://viewer.gorilla-repl.org/view.html?source=github&user=findmyway&repo=plotly-clj&path=examples/line-charts.clj)
-4. [Bar-Charts](http://viewer.gorilla-repl.org/view.html?source=github&user=findmyway&repo=plotly-clj&path=examples/bar-charts.clj)
-4. [Horizontal-Bar-Charts](http://viewer.gorilla-repl.org/view.html?source=github&user=findmyway&repo=plotly-clj&path=examples/horizontal-bar-charts.clj)
-5. [Subplot](http://viewer.gorilla-repl.org/view.html?source=github&user=findmyway&repo=plotly-clj&path=examples/subplot.clj)
-6. [Scater-3d](http://viewer.gorilla-repl.org/view.html?source=github&user=findmyway&repo=plotly-clj&path=examples/scatter-3d.clj)
-7. [Surface](http://viewer.gorilla-repl.org/view.html?source=github&user=findmyway&repo=plotly-clj&path=examples/surface.clj)
+1. [Scatter](https://github.com/findmyway/plotly-clj/blob/master/examples/scatter.clj)
+2. [Bubble-Charts](https://github.com/findmyway/plotly-clj/blob/master/examples/bubble-charts.clj)
+3. [Line-Charts](https://github.com/findmyway/plotly-clj/blob/master/examples/line-charts.clj)
+4. [Bar-Charts](https://github.com/findmyway/plotly-clj/blob/master/examples/bar-charts.clj)
+5. [Horizontal-Bar-Charts](https://github.com/findmyway/plotly-clj/blob/master/examples/horizontal-bar-charts.clj)
+6. [Subplot](https://github.com/findmyway/plotly-clj/blob/master/examples/subplot.clj)
+7. [Scater-3d](https://github.com/findmyway/plotly-clj/blob/master/examples/scatter-3d.clj)
+8. [Surface](https://github.com/findmyway/plotly-clj/blob/master/examples/surface.clj)
 
 ### Plot offline in a html page
 
